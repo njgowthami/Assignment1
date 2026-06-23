@@ -1183,7 +1183,7 @@ if page == "✏️ CRUD Operations":
     if operation == "View Players":
         st.header("View All Players")
         # Code to fetch and display player records from MySQL
-        query = "SELECT * FROM ind_players"
+        query = "SELECT name as 'Player Name',role as 'Role',bat_style as 'Batting Style',bowl_style as 'Bowling Style' FROM ind_players;"
         df = run_query(query)
         st.dataframe(df, use_container_width=True, hide_index=True)
 
